@@ -1,0 +1,35 @@
+# Node / frontend
+node_modules/
+dist/
+.vite/
+.cache/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Rust / Soroban
+target/
+**/target/
+Cargo.lock
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc
+.claude/
+*.tar.gz
+*.zip

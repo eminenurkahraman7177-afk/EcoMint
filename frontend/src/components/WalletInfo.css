@@ -1,0 +1,131 @@
+.wallet-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.label {
+    font-weight: 600;
+    color: #1f2937;
+    font-size: 16px;
+}
+
+.explorer-link {
+    color: #667eea;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.explorer-link:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+.address-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.field-label {
+    color: #6b7280;
+    font-size: 13px;
+    font-weight: 500;
+    flex-shrink: 0;
+    min-width: 50px;
+}
+
+.address {
+    font-family: 'Monaco', 'Courier New', monospace;
+    font-size: 13px;
+    color: #374151;
+    flex: 1;
+    word-break: break-all;
+}
+
+.copy-btn {
+    background: #e5e7eb;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.copy-btn:hover {
+    background: #d1d5db;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+.loading,
+.value {
+    font-size: 14px;
+    color: #374151;
+    font-weight: 500;
+}
+
+.balance {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.unit {
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.network-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    width: fit-content;
+}
+
+.loading {
+    color: #9ca3af;
+    font-style: italic;
+}
